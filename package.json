@@ -17,6 +17,6 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@villev/estorm": "^0.21.0"
+    "@villev/estorm": "^0.21.1"
   }
 }
